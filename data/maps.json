@@ -1,0 +1,859 @@
+[
+  {
+    "slug": "sydney-opera-house-royal-botanic-garden",
+    "name": "Sydney Opera House and Royal Botanic Garden",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Asia and Oceania",
+    "tags": [
+      "city",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 15475020,
+    "sha256": "c94f8ba0445203e50d0ed53e68108c226c09b4628648bd9093f2211cf8a73997",
+    "page": "https://mapmc.app/showcase/sydney-opera-house-royal-botanic-garden",
+    "download": "https://mapmc.app/api/world-tour/download/sydney-opera-house-royal-botanic-garden/java?utm_source=github",
+    "image": "images/maps/sydney-opera-house-royal-botanic-garden.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/sydney-opera-house-royal-botanic-garden-9280a6ac39b2967774303b1f9a08a4cc8afd953a7be3479d63873bea6e0fb953.mp4"
+  },
+  {
+    "slug": "arashiyama-bamboo-grove-togetsukyo-bridge",
+    "name": "Arashiyama Bamboo Grove, Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "region": "Asia and Oceania",
+    "tags": [
+      "nature",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8080308,
+    "sha256": "8f7d11e0b5b79f9a005633cdf5268f61a30618be7bfedd8d235e8a582f1f3153",
+    "page": "https://mapmc.app/showcase/arashiyama-bamboo-grove-togetsukyo-bridge",
+    "download": "https://mapmc.app/api/world-tour/download/arashiyama-bamboo-grove-togetsukyo-bridge/java?utm_source=github",
+    "image": "images/maps/arashiyama-bamboo-grove-togetsukyo-bridge.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/arashiyama-bamboo-grove-togetsukyo-bridge-b00e4a7fc96e4b2e9852ca1b12d1553f3eddecda295afd7a056622f7e2deaed6.mp4"
+  },
+  {
+    "slug": "machu-picchu-citadel",
+    "name": "Machu Picchu",
+    "city": "Cusco Region",
+    "country": "Peru",
+    "region": "Americas",
+    "tags": [
+      "historic",
+      "nature"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10196934,
+    "sha256": "e36283006003ac5f79565176cecb0849aab5bf271444279f7b553f282a5f67cc",
+    "page": "https://mapmc.app/showcase/machu-picchu-citadel",
+    "download": "https://mapmc.app/api/world-tour/download/machu-picchu-citadel/java?utm_source=github",
+    "image": "images/maps/machu-picchu-citadel.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/machu-picchu-citadel-30a04dc28f3f2e9d5d17e7082c9f6d4e511c9b4a4d55f9dedd1272a26b78d892.mp4"
+  },
+  {
+    "slug": "grand-canal-rialto-bridge-venice",
+    "name": "Grand Canal and Rialto Bridge, Venice",
+    "city": "Venice",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9967578,
+    "sha256": "3d138b73cc890ce9d8b3ea31c2439d1e872474af9bc316766a13bb215a5689ad",
+    "page": "https://mapmc.app/showcase/grand-canal-rialto-bridge-venice",
+    "download": "https://mapmc.app/api/world-tour/download/grand-canal-rialto-bridge-venice/java?utm_source=github",
+    "image": "images/maps/grand-canal-rialto-bridge-venice.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/grand-canal-rialto-bridge-venice-794b30b9fcd208ca6ecf2ed1ef5d7a0e21319989d1c78a12556d528c47e41967.mp4"
+  },
+  {
+    "slug": "rome-colosseum-roman-forum",
+    "name": "Rome Colosseum & Roman Forum",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8474105,
+    "sha256": "cf1c5bc4ac0de0f62887c2d06412c01301c81c2a72d3050e1037421036546b2a",
+    "page": "https://mapmc.app/showcase/rome-colosseum-roman-forum",
+    "download": "https://mapmc.app/api/world-tour/download/rome-colosseum-roman-forum/java?utm_source=github",
+    "image": "images/maps/rome-colosseum-roman-forum.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/rome-colosseum-roman-forum-a0547bc4a6f8384cd4a033655e1fb72dd3d68cc8758c442500a0ba1b4c34ed1d.mp4"
+  },
+  {
+    "slug": "athens-acropolis-plaka",
+    "name": "Acropolis of Athens & Plaka",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10361417,
+    "sha256": "2381ec31f092430570612d6d5ef2e9cad46e56b6472c881fb06ddc36048684d2",
+    "page": "https://mapmc.app/showcase/athens-acropolis-plaka",
+    "download": "https://mapmc.app/api/world-tour/download/athens-acropolis-plaka/java?utm_source=github",
+    "image": "images/maps/athens-acropolis-plaka.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/athens-acropolis-plaka-24a305a141585698af592a8809080895d118f93021691edafc516cd89f29b725.mp4"
+  },
+  {
+    "slug": "madrid-royal-palace-oriente",
+    "name": "Royal Palace of Madrid & Plaza de Oriente",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10758134,
+    "sha256": "8472d13f24cdd0ccd76a1ea480e46d834b9e1687ed2ec26c696154d266724fc8",
+    "page": "https://mapmc.app/showcase/madrid-royal-palace-oriente",
+    "download": "https://mapmc.app/api/world-tour/download/madrid-royal-palace-oriente/java?utm_source=github",
+    "image": "images/maps/madrid-royal-palace-oriente.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/madrid-royal-palace-oriente-f45a4119e7c27bbdfbeaabd53d8b94c4c5e023a8d491df061240a4fb7c8d7f6c.mp4"
+  },
+  {
+    "slug": "vienna-schonbrunn-palace",
+    "name": "Schönbrunn Palace",
+    "city": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "nature"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 5297949,
+    "sha256": "81b793fc795b59bfdd7060eee28f6a53b8da003f27fb38c6b2510726eb1becd5",
+    "page": "https://mapmc.app/showcase/vienna-schonbrunn-palace",
+    "download": "https://mapmc.app/api/world-tour/download/vienna-schonbrunn-palace/java?utm_source=github",
+    "image": "images/maps/vienna-schonbrunn-palace.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/vienna-schonbrunn-palace-92c6812fb4871f41fa7f742039a43ffee6287aff67c804e3b8c5264bf9616cb5.mp4"
+  },
+  {
+    "slug": "tokyo-tower-shiba-park",
+    "name": "Tokyo Tower & Shiba Park",
+    "city": "Tokyo",
+    "country": "Japan",
+    "region": "Asia and Oceania",
+    "tags": [
+      "city",
+      "nature"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11504812,
+    "sha256": "7c9fda8bf13cb929a382642defe3cf24ff9f3941451e7ae7fd610822eab97b95",
+    "page": "https://mapmc.app/showcase/tokyo-tower-shiba-park",
+    "download": "https://mapmc.app/api/world-tour/download/tokyo-tower-shiba-park/java?utm_source=github",
+    "image": "images/maps/tokyo-tower-shiba-park.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/tokyo-tower-shiba-park-47260893cd9382b98f976af6cc4391277e536c35a55585a02695fe99fd265114.mp4"
+  },
+  {
+    "slug": "prague-old-town-square",
+    "name": "Prague Old Town Square",
+    "city": "Prague",
+    "country": "Czechia",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9751406,
+    "sha256": "b9132b68bfbc7a9da443ea7d039aeef418c7a17fb9abab52e914e0625889f42e",
+    "page": "https://mapmc.app/showcase/prague-old-town-square",
+    "download": "https://mapmc.app/api/world-tour/download/prague-old-town-square/java?utm_source=github",
+    "image": "images/maps/prague-old-town-square.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/prague-old-town-square-a2d5ac41b73067cf0b75cfa68a7378f38d2e138d9475ab9022a86e349b537b54.mp4"
+  },
+  {
+    "slug": "petra-jordan",
+    "name": "Petra",
+    "city": "Petra",
+    "country": "Jordan",
+    "region": "Asia and Oceania",
+    "tags": [
+      "historic",
+      "nature"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 6295605,
+    "sha256": "eeb7e90f79027ffe61701cddcaffbc0a973a96e2f89037c461df6ac1af4e7c48",
+    "page": "https://mapmc.app/showcase/petra-jordan",
+    "download": "https://mapmc.app/api/world-tour/download/petra-jordan/java?utm_source=github",
+    "image": "images/maps/petra-jordan.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/petra-jordan-f6df5d44ce0266d5764e33eccca02195ae744db1c159929b264c728d6a5c1ef9.mp4"
+  },
+  {
+    "slug": "paris-montmartre-sacre-coeur",
+    "name": "Montmartre & Sacré-Cœur",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 15212640,
+    "sha256": "2ad9e63bdbe273d6f8fd9a5be8a4fcbbe04e12b0906c921fbf0a293b3f4c5e41",
+    "page": "https://mapmc.app/showcase/paris-montmartre-sacre-coeur",
+    "download": "https://mapmc.app/api/world-tour/download/paris-montmartre-sacre-coeur/java?utm_source=github",
+    "image": "images/maps/paris-montmartre-sacre-coeur.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/paris-montmartre-sacre-coeur-6f3aa752b8b2fada825ed11b4612e484e2d30422766906ba01a104903c1f0bc3.mp4"
+  },
+  {
+    "slug": "istanbul-hagia-sophia",
+    "name": "Hagia Sophia",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8379896,
+    "sha256": "5c22cb4c85f7cde45809b5887d94942eebbfb93e203aed540decf27df9355365",
+    "page": "https://mapmc.app/showcase/istanbul-hagia-sophia",
+    "download": "https://mapmc.app/api/world-tour/download/istanbul-hagia-sophia/java?utm_source=github",
+    "image": "images/maps/istanbul-hagia-sophia.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/istanbul-hagia-sophia-74d7ecc4d63dbe829c926323c9e473faced7e01cb23f67fee0db300f9acc3723.mp4"
+  },
+  {
+    "slug": "barcelona-sagrada-familia",
+    "name": "Sagrada Familia",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 13346568,
+    "sha256": "b04cf7d0032a0f0f74016a73d777a47a799700cdb182ecf7661c4e1a6acceabf",
+    "page": "https://mapmc.app/showcase/barcelona-sagrada-familia",
+    "download": "https://mapmc.app/api/world-tour/download/barcelona-sagrada-familia/java?utm_source=github",
+    "image": "images/maps/barcelona-sagrada-familia.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/barcelona-sagrada-familia-34ae3cf26132b5d60cb8fae4ae34639025bb2b128362d45cfc99f9d7003120ab.mp4"
+  },
+  {
+    "slug": "london-westminster",
+    "name": "London Westminster",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8732990,
+    "sha256": "2269e035eb9fdb9295bdce87e8c642b966a0f3addc1f5ac354ab01d4e63cad80",
+    "page": "https://mapmc.app/showcase/london-westminster",
+    "download": "https://mapmc.app/api/world-tour/download/london-westminster/java?utm_source=github",
+    "image": "images/maps/london-westminster.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/london-westminster-b60136569006edb4b859c7daac56185b7e85a034d8101f24c0790bdd63bc4a5b.mp4"
+  },
+  {
+    "slug": "florence-duomo",
+    "name": "Florence Cathedral",
+    "city": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11792395,
+    "sha256": "cc74b3a9fdb6dc2f8942c186b2c1ca94949b1b28b4b4a383ec990a0a2d27176b",
+    "page": "https://mapmc.app/showcase/florence-duomo",
+    "download": "https://mapmc.app/api/world-tour/download/florence-duomo/java?utm_source=github",
+    "image": "images/maps/florence-duomo.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/florence-duomo-a78a0d06ec93bcbd87e11845954cbcc31abab9fbb83c832fc433bbb567e86b3b.mp4"
+  },
+  {
+    "slug": "edinburgh-castle-royal-mile",
+    "name": "Edinburgh Castle and Castlehill",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "tags": [
+      "historic",
+      "city"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9800668,
+    "sha256": "d289b782568151039b92bed64c3d2e72b0b3aea139b828c02143d31f062917ae",
+    "page": "https://mapmc.app/showcase/edinburgh-castle-royal-mile",
+    "download": "https://mapmc.app/api/world-tour/download/edinburgh-castle-royal-mile/java?utm_source=github",
+    "image": "images/maps/edinburgh-castle-royal-mile.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/edinburgh-castle-royal-mile-a41eac81751ff2157a3924df6a8fbc0613281e6e557c724636e991ec1d1d3bc1.mp4"
+  },
+  {
+    "slug": "bruges-markt-belfry",
+    "name": "Bruges Markt and Belfry",
+    "city": "Bruges",
+    "country": "Belgium",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11138580,
+    "sha256": "e812eba9ae1b94833455747be433becc5d799fe56b4c664ff5183b92ebd7f00d",
+    "page": "https://mapmc.app/showcase/bruges-markt-belfry",
+    "download": "https://mapmc.app/api/world-tour/download/bruges-markt-belfry/java?utm_source=github",
+    "image": "images/maps/bruges-markt-belfry.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/bruges-markt-belfry-359d346a1504ee753122271400a443cd951e083482aaab04210589210bde12e4.mp4"
+  },
+  {
+    "slug": "stockholm-gamla-stan",
+    "name": "Stockholm Gamla Stan",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "waterfront",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8584234,
+    "sha256": "4d6d55dcd9ac6798acd08ce9643e5fef7002b224db0878d1fe8eaf5e88d3eaa5",
+    "page": "https://mapmc.app/showcase/stockholm-gamla-stan",
+    "download": "https://mapmc.app/api/world-tour/download/stockholm-gamla-stan/java?utm_source=github",
+    "image": "images/maps/stockholm-gamla-stan.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/stockholm-gamla-stan-8b343fe4a64146bfefebe4a0f8a9c9f2cdf8d8b6594475c983a7470e5ac539ef.mp4"
+  },
+  {
+    "slug": "budapest-parliament",
+    "name": "Budapest Parliament",
+    "city": "Budapest",
+    "country": "Hungary",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 7764302,
+    "sha256": "dd2da6679c84e697f442297e367629ac8b9f7f2f4cbb50ddd5741d28d3d86e76",
+    "page": "https://mapmc.app/showcase/budapest-parliament",
+    "download": "https://mapmc.app/api/world-tour/download/budapest-parliament/java?utm_source=github",
+    "image": "images/maps/budapest-parliament.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/budapest-parliament-a5da3dd115d6457dea381e0ecf656579b5e63da7bf268b756779cdf60a98cc4e.mp4"
+  },
+  {
+    "slug": "seoul-gyeongbokgung",
+    "name": "Seoul Gyeongbokgung",
+    "city": "Seoul",
+    "country": "South Korea",
+    "region": "Asia and Oceania",
+    "tags": [
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 6797223,
+    "sha256": "49da73a77a4b1f96372fff9301aa855e47c18156901e684271a3664c77447083",
+    "page": "https://mapmc.app/showcase/seoul-gyeongbokgung",
+    "download": "https://mapmc.app/api/world-tour/download/seoul-gyeongbokgung/java?utm_source=github",
+    "image": "images/maps/seoul-gyeongbokgung.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/seoul-gyeongbokgung-11fd9af0dc49a921e3d49080d1fb08f76823826cf7ff09decad642e20c8f0743.mp4"
+  },
+  {
+    "slug": "amsterdam-dam-square",
+    "name": "Amsterdam Dam Square",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic",
+      "waterfront"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 12530530,
+    "sha256": "483cde2bc4e0877db9f040a733e0ded87ae1f30248c0bc63b8a0c9a72588db58",
+    "page": "https://mapmc.app/showcase/amsterdam-dam-square",
+    "download": "https://mapmc.app/api/world-tour/download/amsterdam-dam-square/java?utm_source=github",
+    "image": "images/maps/amsterdam-dam-square.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/amsterdam-dam-square-49429e46c3d34b945848885f55f12c2ca70b444482db3e3dfe7959aaad8c30a1.mp4"
+  },
+  {
+    "slug": "buenos-aires-plaza-de-mayo",
+    "name": "Buenos Aires Plaza de Mayo",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "region": "Americas",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9066392,
+    "sha256": "2307a40ef8a2063b3d2fad35e4f3a61242b6847a76b7ce9acf6539122946c042",
+    "page": "https://mapmc.app/showcase/buenos-aires-plaza-de-mayo",
+    "download": "https://mapmc.app/api/world-tour/download/buenos-aires-plaza-de-mayo/java?utm_source=github",
+    "image": "images/maps/buenos-aires-plaza-de-mayo.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/buenos-aires-plaza-de-mayo-547fd940818334b3850ffcd8dedd8d8e1db6a42ea1361e985397a7d549fe6357.mp4"
+  },
+  {
+    "slug": "quebec-chateau-frontenac",
+    "name": "Old Quebec and Château Frontenac",
+    "city": "Quebec City",
+    "country": "Canada",
+    "region": "Americas",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 7836138,
+    "sha256": "d9e8eb25315ba44379571939b484862ec00b9f986962df7a2f0c46639d278dc9",
+    "page": "https://mapmc.app/showcase/quebec-chateau-frontenac",
+    "download": "https://mapmc.app/api/world-tour/download/quebec-chateau-frontenac/java?utm_source=github",
+    "image": "images/maps/quebec-chateau-frontenac.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/quebec-chateau-frontenac-6407ca796e1412c869930a3661c154653bb1254a9bded979ba6488d02324518b.mp4"
+  },
+  {
+    "slug": "munich-marienplatz",
+    "name": "Munich Marienplatz",
+    "city": "Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 12775719,
+    "sha256": "b74462bf1434ba134b93b40ab28f7d2027b75f8e34561934f53efdfc5eb9766c",
+    "page": "https://mapmc.app/showcase/munich-marienplatz",
+    "download": "https://mapmc.app/api/world-tour/download/munich-marienplatz/java?utm_source=github",
+    "image": "images/maps/munich-marienplatz.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/munich-marienplatz-43e85260ddacfe35e6b0bb64f1466adb3e524ea9af1e98ac564c7f1020f9af2e.mp4"
+  },
+  {
+    "slug": "barcelona-sagrada-familia-eixample",
+    "name": "Barcelona Eixample",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 13262255,
+    "sha256": "4d412dcb806e19ae31589e74072d0c8d178472e981487321cb651a1dd4591fe1",
+    "page": "https://mapmc.app/showcase/barcelona-sagrada-familia-eixample",
+    "download": "https://mapmc.app/api/world-tour/download/barcelona-sagrada-familia-eixample/java?utm_source=github",
+    "image": "images/maps/barcelona-sagrada-familia-eixample.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/barcelona-sagrada-familia-eixample-46e7c75011026ecc0a72a125095d1fd273adb9fd8bc54c72852494981b69549b.mp4"
+  },
+  {
+    "slug": "lisbon-rossio-baixa",
+    "name": "Lisbon Rossio",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 12867820,
+    "sha256": "863362619dc76a7211aef9baa63aa4bdd24333b9ac576a5659e84e465481c11e",
+    "page": "https://mapmc.app/showcase/lisbon-rossio-baixa",
+    "download": "https://mapmc.app/api/world-tour/download/lisbon-rossio-baixa/java?utm_source=github",
+    "image": "images/maps/lisbon-rossio-baixa.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/lisbon-rossio-baixa-fb8d406d85ca9380e993698a8094654b7f8a682452927e48714dabc3b303800c.mp4"
+  },
+  {
+    "slug": "krakow-main-market-square",
+    "name": "Krakow Main Market Square",
+    "city": "Krakow",
+    "country": "Poland",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11135504,
+    "sha256": "1fa4034f42124cc968cbf9ef103094e17d8270276e6a8303a41b2dca95e1c1a2",
+    "page": "https://mapmc.app/showcase/krakow-main-market-square",
+    "download": "https://mapmc.app/api/world-tour/download/krakow-main-market-square/java?utm_source=github",
+    "image": "images/maps/krakow-main-market-square.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/krakow-main-market-square-254f7377052f718221e1d39bbb8557a4bb1f595e70d26b768c7fa5e59806f44d.mp4"
+  },
+  {
+    "slug": "tallinn-town-hall-toompea",
+    "name": "Tallinn Old Town",
+    "city": "Tallinn",
+    "country": "Estonia",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11378305,
+    "sha256": "e77fe74e85e1d7dad0c5facdfcb96515aea691fb1de07046e3244845f258ff8f",
+    "page": "https://mapmc.app/showcase/tallinn-town-hall-toompea",
+    "download": "https://mapmc.app/api/world-tour/download/tallinn-town-hall-toompea/java?utm_source=github",
+    "image": "images/maps/tallinn-town-hall-toompea.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/tallinn-town-hall-toompea-3c6a57ded7036afffc10ff7cc7d659d72b864f216bf8da443f0d314482435a56.mp4"
+  },
+  {
+    "slug": "berlin-brandenburg-pariser-platz",
+    "name": "Berlin Brandenburg Gate",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8627097,
+    "sha256": "69de4765eb3ec654cd94142a9dde5e3bb8ffb78310eb8ab36f0d8eeac2550e47",
+    "page": "https://mapmc.app/showcase/berlin-brandenburg-pariser-platz",
+    "download": "https://mapmc.app/api/world-tour/download/berlin-brandenburg-pariser-platz/java?utm_source=github",
+    "image": "images/maps/berlin-brandenburg-pariser-platz.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/berlin-brandenburg-pariser-platz-b1ac1b1b161dd20aef44f772436da3d6f7a986a31033b3c15975fb9773132dd1.mp4"
+  },
+  {
+    "slug": "copenhagen-amalienborg-frederiksstaden",
+    "name": "Copenhagen Amalienborg",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9261705,
+    "sha256": "c12f4aa3c5ef00e8e664a7d50a053ed7b412300703e3f31fcee849acf6fc03a8",
+    "page": "https://mapmc.app/showcase/copenhagen-amalienborg-frederiksstaden",
+    "download": "https://mapmc.app/api/world-tour/download/copenhagen-amalienborg-frederiksstaden/java?utm_source=github",
+    "image": "images/maps/copenhagen-amalienborg-frederiksstaden.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/copenhagen-amalienborg-frederiksstaden-986a7484236e18212cc36ee9a620ced4efaf3cc0f0c31d0d1a9763de9d8a3b6f.mp4"
+  },
+  {
+    "slug": "mexico-city-zocalo",
+    "name": "Mexico City Zocalo",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "region": "Americas",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10304787,
+    "sha256": "fda0e07acc5c891150733a4a1b8934050d0c2220bca12bee1ee2d69a41a7e909",
+    "page": "https://mapmc.app/showcase/mexico-city-zocalo",
+    "download": "https://mapmc.app/api/world-tour/download/mexico-city-zocalo/java?utm_source=github",
+    "image": "images/maps/mexico-city-zocalo.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/mexico-city-zocalo-9e864ce0626746dcb17f7c8ffb479ecac1b762c24fbf93044c83c4d78c82d6bf.mp4"
+  },
+  {
+    "slug": "boston-beacon-hill-state-house",
+    "name": "Boston Beacon Hill",
+    "city": "Boston",
+    "country": "United States",
+    "region": "Americas",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 12448332,
+    "sha256": "524abec784a91c5bcbba493358f70f58752b8bc56a63a26f2d2a5faea102fa9e",
+    "page": "https://mapmc.app/showcase/boston-beacon-hill-state-house",
+    "download": "https://mapmc.app/api/world-tour/download/boston-beacon-hill-state-house/java?utm_source=github",
+    "image": "images/maps/boston-beacon-hill-state-house.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/boston-beacon-hill-state-house-83f14cafc7ded6a2b151ba9e4e1c78fb882dddc732c44382a46e89ccb14c89f1.mp4"
+  },
+  {
+    "slug": "singapore-civic-district-padang",
+    "name": "Singapore Civic District",
+    "city": "Singapore",
+    "country": "Singapore",
+    "region": "Asia and Oceania",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9871570,
+    "sha256": "72b90fd8402fa95f7edec27e4c847395738b82004e9e947c3840ece13930f4e3",
+    "page": "https://mapmc.app/showcase/singapore-civic-district-padang",
+    "download": "https://mapmc.app/api/world-tour/download/singapore-civic-district-padang/java?utm_source=github",
+    "image": "images/maps/singapore-civic-district-padang.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/singapore-civic-district-padang-8ee641a966990ecfb681f27ee62175c00d9bac7d49e801b7288659bf426d7e63.mp4"
+  },
+  {
+    "slug": "salzburg-hohensalzburg-old-town",
+    "name": "Salzburg Hohensalzburg Fortress",
+    "city": "Salzburg",
+    "country": "Austria",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9192334,
+    "sha256": "50877ef29c4b65eed8f9164b6f7bfcdfdf2494a28c31c3620db747c949c2241a",
+    "page": "https://mapmc.app/showcase/salzburg-hohensalzburg-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/salzburg-hohensalzburg-old-town/java?utm_source=github",
+    "image": "images/maps/salzburg-hohensalzburg-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/salzburg-hohensalzburg-old-town-710598fa7f2d16b0ac9979430f318f0b67d7eadbc09e0d8858105dbc9f7b9e52.mp4"
+  },
+  {
+    "slug": "strasbourg-cathedral-old-town",
+    "name": "Strasbourg Cathedral",
+    "city": "Strasbourg",
+    "country": "France",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 13663878,
+    "sha256": "975e55ad51f05de0c149eac75e23aebc031a6a758e2feee7ca92216bab2f4f9b",
+    "page": "https://mapmc.app/showcase/strasbourg-cathedral-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/strasbourg-cathedral-old-town/java?utm_source=github",
+    "image": "images/maps/strasbourg-cathedral-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/strasbourg-cathedral-old-town-82bb6eabeb756303575d4d44301d976487cba5ccc36a23445915cf5becc10f03.mp4"
+  },
+  {
+    "slug": "ghent-belfry-saint-bavo",
+    "name": "Ghent Belfry",
+    "city": "Ghent",
+    "country": "Belgium",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 11278148,
+    "sha256": "aa4879b9119fa9d84634198495a55341c0840f4b9f2a18663afe30834a8cd05b",
+    "page": "https://mapmc.app/showcase/ghent-belfry-saint-bavo",
+    "download": "https://mapmc.app/api/world-tour/download/ghent-belfry-saint-bavo/java?utm_source=github",
+    "image": "images/maps/ghent-belfry-saint-bavo.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/ghent-belfry-saint-bavo-c4f6cf2a301b0fc0c5408ef6ca1eadf1c68c0e2b45e7eb183b80ada63422adc4.mp4"
+  },
+  {
+    "slug": "bern-bundesplatz-old-town",
+    "name": "Bern Bundesplatz",
+    "city": "Bern",
+    "country": "Switzerland",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10101287,
+    "sha256": "1f69a494e0e492610fcc905c0e5163dbbe304c6b75c21a2a7393f6424e1294e6",
+    "page": "https://mapmc.app/showcase/bern-bundesplatz-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/bern-bundesplatz-old-town/java?utm_source=github",
+    "image": "images/maps/bern-bundesplatz-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/bern-bundesplatz-old-town-d96f898be6a413eebbf0d9349b34996d4332b51483af7352072f0bdfc8b38186.mp4"
+  },
+  {
+    "slug": "ljubljana-castle-old-town",
+    "name": "Ljubljana Castle",
+    "city": "Ljubljana",
+    "country": "Slovenia",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9882485,
+    "sha256": "71badea1b4c13099eed3a8f6b0b540abac008634b33a03b686ff337e0d504814",
+    "page": "https://mapmc.app/showcase/ljubljana-castle-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/ljubljana-castle-old-town/java?utm_source=github",
+    "image": "images/maps/ljubljana-castle-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/ljubljana-castle-old-town-3ee6b7b5952519250824d582d1807726699a30a8c765989aaa68c03f908c385b.mp4"
+  },
+  {
+    "slug": "zagreb-saint-marks-upper-town",
+    "name": "Zagreb St Mark’s Square",
+    "city": "Zagreb",
+    "country": "Croatia",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9899071,
+    "sha256": "417c2d1b75da947abc18d9e4d2fcc90b23b41c847965316f8a4fbd91fe431d35",
+    "page": "https://mapmc.app/showcase/zagreb-saint-marks-upper-town",
+    "download": "https://mapmc.app/api/world-tour/download/zagreb-saint-marks-upper-town/java?utm_source=github",
+    "image": "images/maps/zagreb-saint-marks-upper-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/zagreb-saint-marks-upper-town-e4143758e93c6afdac7c4feb5ade26f1f8ee194a3accca4af4abc701d3672a51.mp4"
+  },
+  {
+    "slug": "bratislava-castle-old-town",
+    "name": "Bratislava Castle",
+    "city": "Bratislava",
+    "country": "Slovakia",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 9051098,
+    "sha256": "46540885c8e708dd13c02ad9ad618410539d5e8a5da678f0067869087c9c656f",
+    "page": "https://mapmc.app/showcase/bratislava-castle-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/bratislava-castle-old-town/java?utm_source=github",
+    "image": "images/maps/bratislava-castle-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/bratislava-castle-old-town-3f0104cd49591e3553364196332d6f536322bbcbd265e36555bb256ad06ed7b6.mp4"
+  },
+  {
+    "slug": "riga-dome-square-old-town",
+    "name": "Riga Dome Square",
+    "city": "Riga",
+    "country": "Latvia",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8485032,
+    "sha256": "b7f626b2014e2d6cfd984c45792662f5c61daf0a6ce91b2b914c91ed76f8f875",
+    "page": "https://mapmc.app/showcase/riga-dome-square-old-town",
+    "download": "https://mapmc.app/api/world-tour/download/riga-dome-square-old-town/java?utm_source=github",
+    "image": "images/maps/riga-dome-square-old-town.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/riga-dome-square-old-town-3840059dbec6e487730c0d05b9c22a3b62b8717de71cf1232f556d21dbbfe7ac.mp4"
+  },
+  {
+    "slug": "vilnius-cathedral-square",
+    "name": "Vilnius Cathedral Square",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 8809166,
+    "sha256": "c7ca854467aba1c30f4cce258da16f04008bf9d9ca07f870517018772b70ab12",
+    "page": "https://mapmc.app/showcase/vilnius-cathedral-square",
+    "download": "https://mapmc.app/api/world-tour/download/vilnius-cathedral-square/java?utm_source=github",
+    "image": "images/maps/vilnius-cathedral-square.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/vilnius-cathedral-square-4b365bc16706f879457ce958bcf0b1b3e6e54e07e17a21557978e9a9fa3fa86e.mp4"
+  },
+  {
+    "slug": "helsinki-senate-square",
+    "name": "Helsinki Senate Square",
+    "city": "Helsinki",
+    "country": "Finland",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 10301319,
+    "sha256": "18b95c23769a028aecda346eb800969b97bc3342de97ecf257de143ffbfd7b02",
+    "page": "https://mapmc.app/showcase/helsinki-senate-square",
+    "download": "https://mapmc.app/api/world-tour/download/helsinki-senate-square/java?utm_source=github",
+    "image": "images/maps/helsinki-senate-square.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/helsinki-senate-square-68d50b0c606e3b0094dcaad89b9ceb2f9711432f3a91da8a2099dc254c90ad85.mp4"
+  },
+  {
+    "slug": "porto-clerigos-aliados",
+    "name": "Porto Clérigos Tower and Aliados",
+    "city": "Porto",
+    "country": "Portugal",
+    "region": "Europe",
+    "tags": [
+      "city",
+      "historic"
+    ],
+    "edition": "Java",
+    "minecraftVersion": "1.21.4",
+    "sizeBytes": 13363640,
+    "sha256": "fc5a50ee18705e01763822a58e57bceec8a3a9fbafb3d2fb7f6b18a47a578113",
+    "page": "https://mapmc.app/showcase/porto-clerigos-aliados",
+    "download": "https://mapmc.app/api/world-tour/download/porto-clerigos-aliados/java?utm_source=github",
+    "image": "images/maps/porto-clerigos-aliados.webp",
+    "video": "https://cdn.mapmc.app/media/map-library/porto-clerigos-aliados-05118c3a95911ccf1ab822d0e1f85068294b55a8fd5f3676e41c8d681c125b6b.mp4"
+  }
+]
