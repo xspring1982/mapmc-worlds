@@ -4,12 +4,10 @@ Free Minecraft maps of real places, generated from real map data. Download one a
 
 ![Flying over London in Minecraft](images/london-flyover.gif)
 
-| | |
-|---|---|
-| **[45 landmark maps](maps/README.md)** | Java Edition, 5 to 16 MB each, free, no account needed |
-| **[17 larger city worlds](worlds/README.md)** | Java and Bedrock, stored in this repository |
-| **[65 cities on one server](server/README.md)** | Java: `mapmc.app` · Bedrock: `bedrock.mapmc.app`, port `19132` |
-| **[Your own street](https://mapmc.app/generator?utm_source=github)** | Pick any place on the map and generate it (paid, from $6.90) |
+- **[45 landmark maps](maps/README.md):** Java Edition, 5 to 16 MB each, free, no account needed
+- **[17 larger city worlds](worlds/README.md):** Java and Bedrock, stored in this repository
+- **[65 cities on one server](server/README.md):** Java `mapmc.app`, or Bedrock `bedrock.mapmc.app` port `19132`
+- **[Your own street](https://mapmc.app/generator?utm_source=github):** pick any place on the map and generate it (paid, from $6.90)
 
 ## Popular maps
 
