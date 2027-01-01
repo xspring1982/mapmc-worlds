@@ -7,6 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Java
 - Package: `mapmc-world-java.zip`
 - Package size: 23.3 MB
+- All map cases on MapMC: https://mapmc.app/showcase
 
 ## Install
 

@@ -7,6 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Bedrock
 - Package: `mapmc-world-bedrock.mcworld`
 - Package size: 22.2 MB
+- All map cases on MapMC: https://mapmc.app/showcase
 
 ## Install
 

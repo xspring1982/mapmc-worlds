@@ -7,7 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Java
 - Package: `mapmc-world-java.zip`
 - Package size: 45.8 MB
-- MapMC 3D preview: https://mapmc.app/zh/m/NkVb7Hn8FlZ9
+- Related map case on MapMC: https://mapmc.app/showcase/barcelona-sagrada-familia-eixample
 
 ## Install
 
