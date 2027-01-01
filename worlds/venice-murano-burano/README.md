@@ -7,7 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Java
 - Package: `mapmc-world-java.zip`
 - Package size: 29.7 MB
-- MapMC 3D preview: https://mapmc.app/zh/m/ueqXJbX1upIA
+- Related map case on MapMC: https://mapmc.app/showcase/grand-canal-rialto-bridge-venice
 
 ## Install
 

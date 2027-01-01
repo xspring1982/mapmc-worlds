@@ -7,7 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Java
 - Package: `mapmc-world-java.zip`
 - Package size: 42.5 MB
-- MapMC 3D preview: https://mapmc.app/zh/m/83_gd0p1M5aD
+- Related map case on MapMC: https://mapmc.app/showcase/paris-montmartre-sacre-coeur
 
 ## Install
 

@@ -7,6 +7,7 @@ It was generated with [MapMC](https://mapmc.app) from real-world map data. It is
 - Edition: Java
 - Package: `mapmc-world-java.zip`
 - Package size: 20.0 MB
+- Related map case on MapMC: https://mapmc.app/showcase/sydney-opera-house-royal-botanic-garden
 
 ## Install
 
