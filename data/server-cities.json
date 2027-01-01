@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Paris",
+    "lat": 48.858,
+    "lon": 2.294,
+    "wikidata": "Q90"
+  },
+  {
+    "name": "New York",
+    "lat": 40.713,
+    "lon": -74.006,
+    "wikidata": "Q60"
+  },
+  {
+    "name": "Tokyo",
+    "lat": 35.689,
+    "lon": 139.692,
+    "wikidata": "Q1490"
+  },
+  {
+    "name": "London",
+    "lat": 51.507,
+    "lon": -0.128,
+    "wikidata": "Q84"
+  },
+  {
+    "name": "Rome",
+    "lat": 41.893,
+    "lon": 12.483,
+    "wikidata": "Q220"
+  },
+  {
+    "name": "Berlin",
+    "lat": 52.517,
+    "lon": 13.383,
+    "wikidata": "Q64"
+  },
+  {
+    "name": "Barcelona",
+    "lat": 41.383,
+    "lon": 2.177,
+    "wikidata": "Q1492"
+  },
+  {
+    "name": "Amsterdam",
+    "lat": 52.367,
+    "lon": 4.883,
+    "wikidata": "Q727"
+  },
+  {
+    "name": "Venice",
+    "lat": 45.44,
+    "lon": 12.332,
+    "wikidata": "Q641"
+  },
+  {
+    "name": "Prague",
+    "lat": 50.087,
+    "lon": 14.421,
+    "wikidata": "Q1085"
+  },
+  {
+    "name": "Vienna",
+    "lat": 48.208,
+    "lon": 16.372,
+    "wikidata": "Q1741"
+  },
+  {
+    "name": "Istanbul",
+    "lat": 41.01,
+    "lon": 28.96,
+    "wikidata": "Q406"
+  },
+  {
+    "name": "Dubai",
+    "lat": 25.27,
+    "lon": 55.309,
+    "wikidata": "Q612"
+  },
+  {
+    "name": "Singapore",
+    "lat": 1.3,
+    "lon": 103.8,
+    "wikidata": "Q334"
+  },
+  {
+    "name": "Sydney",
+    "lat": -33.868,
+    "lon": 151.21,
+    "wikidata": "Q3130"
+  },
+  {
+    "name": "San Francisco",
+    "lat": 37.775,
+    "lon": -122.419,
+    "wikidata": "Q62"
+  },
+  {
+    "name": "Seoul",
+    "lat": 37.56,
+    "lon": 126.99,
+    "wikidata": "Q8684"
+  },
+  {
+    "name": "Athens",
+    "lat": 37.984,
+    "lon": 23.728,
+    "wikidata": "Q1524"
+  },
+  {
+    "name": "Moscow",
+    "lat": 55.751,
+    "lon": 37.617,
+    "wikidata": "Q649"
+  },
+  {
+    "name": "Giza",
+    "lat": 29.987,
+    "lon": 31.212,
+    "wikidata": "Q81788"
+  },
+  {
+    "name": "Washington, D.C.",
+    "lat": 38.895,
+    "lon": -77.037,
+    "wikidata": "Q61"
+  },
+  {
+    "name": "Hong Kong",
+    "lat": 22.278,
+    "lon": 114.159,
+    "wikidata": "Q8646"
+  },
+  {
+    "name": "Florence",
+    "lat": 43.771,
+    "lon": 11.254,
+    "wikidata": "Q2044"
+  },
+  {
+    "name": "Madrid",
+    "lat": 40.417,
+    "lon": -3.703,
+    "wikidata": "Q2807"
+  },
+  {
+    "name": "Bangkok",
+    "lat": 13.75,
+    "lon": 100.517,
+    "wikidata": "Q1861"
+  },
+  {
+    "name": "Las Vegas",
+    "lat": 36.167,
+    "lon": -115.149,
+    "wikidata": "Q23768"
+  },
+  {
+    "name": "Lisbon",
+    "lat": 38.708,
+    "lon": -9.139,
+    "wikidata": "Q597"
+  },
+  {
+    "name": "Taipei",
+    "lat": 25.038,
+    "lon": 121.562,
+    "wikidata": "Q1867"
+  },
+  {
+    "name": "Mumbai",
+    "lat": 19.076,
+    "lon": 72.877,
+    "wikidata": "Q1156"
+  },
+  {
+    "name": "Chicago",
+    "lat": 41.882,
+    "lon": -87.628,
+    "wikidata": "Q1297"
+  },
+  {
+    "name": "Toronto",
+    "lat": 43.67,
+    "lon": -79.387,
+    "wikidata": "Q172"
+  },
+  {
+    "name": "Kyoto",
+    "lat": 35.012,
+    "lon": 135.768,
+    "wikidata": "Q34600"
+  },
+  {
+    "name": "Munich",
+    "lat": 48.138,
+    "lon": 11.575,
+    "wikidata": "Q1726"
+  },
+  {
+    "name": "Edinburgh",
+    "lat": 55.953,
+    "lon": -3.189,
+    "wikidata": "Q23436"
+  },
+  {
+    "name": "Budapest",
+    "lat": 47.498,
+    "lon": 19.041,
+    "wikidata": "Q1781"
+  },
+  {
+    "name": "Copenhagen",
+    "lat": 55.676,
+    "lon": 12.569,
+    "wikidata": "Q1748"
+  },
+  {
+    "name": "Kraków",
+    "lat": 50.061,
+    "lon": 19.937,
+    "wikidata": "Q31487"
+  },
+  {
+    "name": "Dubrovnik",
+    "lat": 42.64,
+    "lon": 18.108,
+    "wikidata": "Q1722"
+  },
+  {
+    "name": "Rio de Janeiro",
+    "lat": -22.911,
+    "lon": -43.206,
+    "wikidata": "Q8678"
+  },
+  {
+    "name": "Mexico City",
+    "lat": 19.354,
+    "lon": -99.136,
+    "wikidata": "Q1489"
+  },
+  {
+    "name": "Beijing",
+    "lat": 39.907,
+    "lon": 116.391,
+    "wikidata": "Q956"
+  },
+  {
+    "name": "Stockholm",
+    "lat": 59.329,
+    "lon": 18.069,
+    "wikidata": "Q1754"
+  },
+  {
+    "name": "Oslo",
+    "lat": 59.913,
+    "lon": 10.739,
+    "wikidata": "Q585"
+  },
+  {
+    "name": "Helsinki",
+    "lat": 60.171,
+    "lon": 24.938,
+    "wikidata": "Q1757"
+  },
+  {
+    "name": "Brussels",
+    "lat": 50.847,
+    "lon": 4.352,
+    "wikidata": "Q239"
+  },
+  {
+    "name": "Bruges",
+    "lat": 51.209,
+    "lon": 3.224,
+    "wikidata": "Q12994"
+  },
+  {
+    "name": "Salzburg",
+    "lat": 47.8,
+    "lon": 13.045,
+    "wikidata": "Q34713"
+  },
+  {
+    "name": "Zurich",
+    "lat": 47.374,
+    "lon": 8.541,
+    "wikidata": "Q72"
+  },
+  {
+    "name": "Seville",
+    "lat": 37.389,
+    "lon": -5.995,
+    "wikidata": "Q8717"
+  },
+  {
+    "name": "Porto",
+    "lat": 41.15,
+    "lon": -8.611,
+    "wikidata": "Q36433"
+  },
+  {
+    "name": "Dublin",
+    "lat": 53.35,
+    "lon": -6.26,
+    "wikidata": "Q1761"
+  },
+  {
+    "name": "Marrakech",
+    "lat": 31.629,
+    "lon": -7.981,
+    "wikidata": "Q101625"
+  },
+  {
+    "name": "Milan",
+    "lat": 45.467,
+    "lon": 9.19,
+    "wikidata": "Q490"
+  },
+  {
+    "name": "Agra",
+    "lat": 27.18,
+    "lon": 78.02,
+    "wikidata": "Q42941"
+  },
+  {
+    "name": "Hanoi",
+    "lat": 21.024,
+    "lon": 105.841,
+    "wikidata": "Q1858"
+  },
+  {
+    "name": "Kuala Lumpur",
+    "lat": 3.148,
+    "lon": 101.695,
+    "wikidata": "Q1865"
+  },
+  {
+    "name": "Osaka",
+    "lat": 34.694,
+    "lon": 135.502,
+    "wikidata": "Q35765"
+  },
+  {
+    "name": "Melbourne",
+    "lat": -37.814,
+    "lon": 144.963,
+    "wikidata": "Q3141"
+  },
+  {
+    "name": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.382,
+    "wikidata": "Q1486"
+  },
+  {
+    "name": "Havana",
+    "lat": 23.137,
+    "lon": -82.359,
+    "wikidata": "Q1563"
+  },
+  {
+    "name": "Cusco",
+    "lat": -13.517,
+    "lon": -71.979,
+    "wikidata": "Q5582862"
+  },
+  {
+    "name": "Quebec City",
+    "lat": 46.816,
+    "lon": -71.224,
+    "wikidata": "Q2145"
+  },
+  {
+    "name": "Boston",
+    "lat": 42.36,
+    "lon": -71.058,
+    "wikidata": "Q100"
+  },
+  {
+    "name": "Cape Town",
+    "lat": -33.925,
+    "lon": 18.424,
+    "wikidata": "Q5465"
+  },
+  {
+    "name": "Saint Petersburg",
+    "lat": 59.95,
+    "lon": 30.317,
+    "wikidata": "Q656"
+  }
+]

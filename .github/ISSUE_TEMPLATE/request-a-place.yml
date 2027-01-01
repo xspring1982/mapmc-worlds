@@ -1,0 +1,27 @@
+name: Ask for a place
+description: Tell us which real city or landmark you want to see in Minecraft
+title: "Place: "
+labels: ["place request"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: City, landmark or area. Please do not post your home address.
+      placeholder: Old Town Square, Prague
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you want it?
+      options:
+        - As a map to download
+        - On the MapMC server
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you build or do there?

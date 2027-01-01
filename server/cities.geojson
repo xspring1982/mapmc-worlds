@@ -1,0 +1,850 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Paris"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.294,
+     48.858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "New York"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.006,
+     40.713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tokyo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.692,
+     35.689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "London"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.128,
+     51.507
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rome"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.483,
+     41.893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Berlin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.383,
+     52.517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barcelona"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.177,
+     41.383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amsterdam"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.883,
+     52.367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Venice"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.332,
+     45.44
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Prague"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.421,
+     50.087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vienna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.372,
+     48.208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Istanbul"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.96,
+     41.01
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dubai"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.309,
+     25.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Singapore"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sydney"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.21,
+     -33.868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "San Francisco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.419,
+     37.775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Seoul"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.99,
+     37.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Athens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.728,
+     37.984
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Moscow"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.617,
+     55.751
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giza"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.212,
+     29.987
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Washington, D.C."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.037,
+     38.895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hong Kong"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.159,
+     22.278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Florence"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.254,
+     43.771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Madrid"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703,
+     40.417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bangkok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.517,
+     13.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Las Vegas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.149,
+     36.167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lisbon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.139,
+     38.708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Taipei"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.562,
+     25.038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mumbai"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.877,
+     19.076
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chicago"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.628,
+     41.882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Toronto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.387,
+     43.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kyoto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.768,
+     35.012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Munich"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.575,
+     48.138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edinburgh"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.189,
+     55.953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Budapest"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.041,
+     47.498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Copenhagen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.569,
+     55.676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kraków"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.937,
+     50.061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dubrovnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.108,
+     42.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rio de Janeiro"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -43.206,
+     -22.911
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mexico City"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.136,
+     19.354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Beijing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.391,
+     39.907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Stockholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.069,
+     59.329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Oslo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.739,
+     59.913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Helsinki"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.938,
+     60.171
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Brussels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.352,
+     50.847
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bruges"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.224,
+     51.209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Salzburg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.045,
+     47.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Zurich"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.541,
+     47.374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Seville"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.995,
+     37.389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Porto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611,
+     41.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dublin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.26,
+     53.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Marrakech"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.981,
+     31.629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Milan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.19,
+     45.467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Agra"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.02,
+     27.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hanoi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.841,
+     21.024
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kuala Lumpur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.695,
+     3.148
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Osaka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.502,
+     34.694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Melbourne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.963,
+     -37.814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Buenos Aires"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.382,
+     -34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Havana"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.359,
+     23.137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cusco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.979,
+     -13.517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Quebec City"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.224,
+     46.816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boston"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.058,
+     42.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cape Town"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.424,
+     -33.925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Saint Petersburg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.317,
+     59.95
+    ]
+   }
+  }
+ ]
+}

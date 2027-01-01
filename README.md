@@ -1,66 +1,82 @@
-# MapMC Worlds
+# MapMC Worlds: real cities in Minecraft
 
-Playable Minecraft worlds generated from real-world map areas with [MapMC](https://mapmc.app).
+Free Minecraft maps of real places, generated from real map data. Download one and play, or walk through 65 cities with other players on our server.
 
-MapMC turns real map data into downloadable Minecraft worlds. These packages are shared so builders can preview, test, edit, and build on top of real-place starting points.
+![Flying over London in Minecraft](images/london-flyover.gif)
 
-## Available Worlds
+| | |
+|---|---|
+| **[45 landmark maps](maps/README.md)** | Java Edition, 5 to 16 MB each, free, no account needed |
+| **[17 larger city worlds](worlds/README.md)** | Java and Bedrock, stored in this repository |
+| **[65 cities on one server](server/README.md)** | Java: `mapmc.app` · Bedrock: `bedrock.mapmc.app`, port `19132` |
+| **[Your own street](https://mapmc.app/generator?utm_source=github)** | Pick any place on the map and generate it (paid, from $6.90) |
 
-| World | Edition | Download | More on MapMC |
-|---|---|---|---|
-| [Brooklyn, New York, United States](worlds/brooklyn-nyc/) | Bedrock | [Download](worlds/brooklyn-nyc/mapmc-world-bedrock.mcworld) | [All map cases](https://mapmc.app/showcase) |
-| [Centennial Square, Sydney, Australia](worlds/centennial-square-sydney/) | Java | [Download](worlds/centennial-square-sydney/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/sydney-opera-house-royal-botanic-garden) |
-| [Centrum, Amsterdam, Nederland](worlds/centrum-amsterdam/) | Java | [Download](worlds/centrum-amsterdam/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/amsterdam-dam-square) |
-| [Josefov, Praha, Cesko](worlds/josefov-prague/) | Java | [Download](worlds/josefov-prague/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/prague-old-town-square) |
-| [Manhattan Community Board 5, New York, United States](worlds/manhattan-community-board-5/) | Java | [Download](worlds/manhattan-community-board-5/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
-| [Mitte, Berlin, Deutschland](worlds/berlin-mitte/) | Java | [Download](worlds/berlin-mitte/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/berlin-brandenburg-pariser-platz) |
-| [Municipio Roma I, Roma, Italia](worlds/roma-i/) | Java | [Download](worlds/roma-i/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/rome-colosseum-roman-forum) |
-| [Paris 4e Arrondissement, Paris, France](worlds/paris-4e/) | Java | [Download](worlds/paris-4e/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/paris-montmartre-sacre-coeur) |
-| [South of Market, San Francisco, United States](worlds/south-of-market-san-francisco/) | Java | [Download](worlds/south-of-market-san-francisco/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
-| [St Paul's, City of London, United Kingdom](worlds/st-pauls-london/) | Java | [Download](worlds/st-pauls-london/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/london-westminster) |
-| [Venezia-Murano-Burano, Venezia, Italia](worlds/venice-murano-burano/) | Java | [Download](worlds/venice-murano-burano/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/grand-canal-rialto-bridge-venice) |
-| [Washington, United States](worlds/washington-dc-bedrock/) | Bedrock | [Download](worlds/washington-dc-bedrock/mapmc-world-bedrock.mcworld) | [All map cases](https://mapmc.app/showcase) |
-| [l'Eixample, Barcelona, Espana](worlds/barcelona-eixample/) | Java | [Download](worlds/barcelona-eixample/mapmc-world-java.zip) | [Related map case](https://mapmc.app/showcase/barcelona-sagrada-familia-eixample) |
-| [Downtown Dubai, Dubai, United Arab Emirates](worlds/downtown-dubai/) | Java | [Download](worlds/downtown-dubai/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
-| [Yau Tsim Mong District, Hong Kong, China](worlds/yau-tsim-mong-hong-kong/) | Java | [Download](worlds/yau-tsim-mong-hong-kong/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
-| [White House, 1600 Pennsylvania Avenue Northwest](worlds/white-house-washington-dc/) | Java | [Download](worlds/white-house-washington-dc/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
-| [Dogenzaka 2-chome, Shibuya, Japan](worlds/shibuya-dogenzaka/) | Java | [Download](worlds/shibuya-dogenzaka/mapmc-world-java.zip) | [All map cases](https://mapmc.app/showcase) |
+## Popular maps
 
-## How to Use These Files
+<!-- featured:start -->
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/london-westminster"><img src="images/maps/london-westminster.webp" alt="London Westminster in Minecraft"></a><br><b>London Westminster</b><br>London, United Kingdom<br><a href="https://mapmc.app/api/world-tour/download/london-westminster/java?utm_source=github">Download</a> (8.7 MB) · <a href="https://mapmc.app/showcase/london-westminster">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/sydney-opera-house-royal-botanic-garden"><img src="images/maps/sydney-opera-house-royal-botanic-garden.webp" alt="Sydney Opera House and Royal Botanic Garden in Minecraft"></a><br><b>Sydney Opera House and Royal Botanic Garden</b><br>Sydney, Australia<br><a href="https://mapmc.app/api/world-tour/download/sydney-opera-house-royal-botanic-garden/java?utm_source=github">Download</a> (15.5 MB) · <a href="https://mapmc.app/showcase/sydney-opera-house-royal-botanic-garden">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/salzburg-hohensalzburg-old-town"><img src="images/maps/salzburg-hohensalzburg-old-town.webp" alt="Salzburg Hohensalzburg Fortress in Minecraft"></a><br><b>Salzburg Hohensalzburg Fortress</b><br>Salzburg, Austria<br><a href="https://mapmc.app/api/world-tour/download/salzburg-hohensalzburg-old-town/java?utm_source=github">Download</a> (9.2 MB) · <a href="https://mapmc.app/showcase/salzburg-hohensalzburg-old-town">More pictures</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/budapest-parliament"><img src="images/maps/budapest-parliament.webp" alt="Budapest Parliament in Minecraft"></a><br><b>Budapest Parliament</b><br>Budapest, Hungary<br><a href="https://mapmc.app/api/world-tour/download/budapest-parliament/java?utm_source=github">Download</a> (7.8 MB) · <a href="https://mapmc.app/showcase/budapest-parliament">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/florence-duomo"><img src="images/maps/florence-duomo.webp" alt="Florence Cathedral in Minecraft"></a><br><b>Florence Cathedral</b><br>Florence, Italy<br><a href="https://mapmc.app/api/world-tour/download/florence-duomo/java?utm_source=github">Download</a> (11.8 MB) · <a href="https://mapmc.app/showcase/florence-duomo">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/tokyo-tower-shiba-park"><img src="images/maps/tokyo-tower-shiba-park.webp" alt="Tokyo Tower & Shiba Park in Minecraft"></a><br><b>Tokyo Tower & Shiba Park</b><br>Tokyo, Japan<br><a href="https://mapmc.app/api/world-tour/download/tokyo-tower-shiba-park/java?utm_source=github">Download</a> (11.5 MB) · <a href="https://mapmc.app/showcase/tokyo-tower-shiba-park">More pictures</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/machu-picchu-citadel"><img src="images/maps/machu-picchu-citadel.webp" alt="Machu Picchu in Minecraft"></a><br><b>Machu Picchu</b><br>Cusco Region, Peru<br><a href="https://mapmc.app/api/world-tour/download/machu-picchu-citadel/java?utm_source=github">Download</a> (10.2 MB) · <a href="https://mapmc.app/showcase/machu-picchu-citadel">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/berlin-brandenburg-pariser-platz"><img src="images/maps/berlin-brandenburg-pariser-platz.webp" alt="Berlin Brandenburg Gate in Minecraft"></a><br><b>Berlin Brandenburg Gate</b><br>Berlin, Germany<br><a href="https://mapmc.app/api/world-tour/download/berlin-brandenburg-pariser-platz/java?utm_source=github">Download</a> (8.6 MB) · <a href="https://mapmc.app/showcase/berlin-brandenburg-pariser-platz">More pictures</a></td>
+<td width="33%" valign="top"><a href="https://mapmc.app/showcase/bern-bundesplatz-old-town"><img src="images/maps/bern-bundesplatz-old-town.webp" alt="Bern Bundesplatz in Minecraft"></a><br><b>Bern Bundesplatz</b><br>Bern, Switzerland<br><a href="https://mapmc.app/api/world-tour/download/bern-bundesplatz-old-town/java?utm_source=github">Download</a> (10.1 MB) · <a href="https://mapmc.app/showcase/bern-bundesplatz-old-town">More pictures</a></td>
+</tr>
+</table>
+<!-- featured:end -->
 
-### Java Edition
+**[See all 45 maps →](maps/README.md)**
 
-1. Download the world zip.
-2. Create a new folder for the world.
-3. Extract the zip contents into that folder.
-4. Move the folder into your Minecraft Java saves directory.
-   - macOS: `~/Library/Application Support/minecraft/saves`
+## Play on the server
+
+![Paris on the MapMC server](images/server-paris.webp)
+
+Add `mapmc.app` in Java Edition, or `bedrock.mapmc.app` with port `19132` in Bedrock Edition. You start in Paris, close to the Eiffel Tower. Type `/go` to jump between places.
+
+[All 65 cities](server/README.md) · [World map of the cities](server/cities.geojson) · [Discord](https://discord.gg/vnVmK4PTge)
+
+## Install a map
+
+**Java Edition**
+
+1. Download the ZIP.
+2. Make a new folder in your Minecraft `saves` folder:
    - Windows: `%APPDATA%\.minecraft\saves`
+   - macOS: `~/Library/Application Support/minecraft/saves`
    - Linux: `~/.minecraft/saves`
-5. Launch Minecraft Java Edition and open it from Singleplayer.
+3. Extract the ZIP into that new folder. `level.dat` must be directly inside it.
+4. Start Minecraft and open the world from Singleplayer.
 
-Make sure `level.dat` is inside the world folder after extraction.
+The landmark maps were made for Minecraft 1.21.4. If you open one in a newer version, Minecraft upgrades the world, so keep a copy of the ZIP.
 
-### Bedrock Edition
+**Bedrock Edition**
 
-1. Download the `.mcworld` file.
-2. Open it with Minecraft Bedrock Edition.
-3. Import the world and open it from your world list.
+Download the `.mcworld` file and open it. Minecraft imports it into your world list.
 
-## Screenshots
+## Ask for a city or report a problem
 
-![Josefov, Praha, Cesko preview](worlds/josefov-prague/screenshots/josefov-prague-preview-1.png)
+- [Ask for a place](https://github.com/xspring1982/mapmc-worlds/issues/new?template=request-a-place.yml)
+- [Report a broken map](https://github.com/xspring1982/mapmc-worlds/issues/new?template=map-problem.yml)
 
-![Mitte, Berlin, Deutschland preview](worlds/berlin-mitte/screenshots/berlin-mitte-preview-1.png)
+## Use the data
 
-![Municipio Roma I, Roma, Italia preview](worlds/roma-i/screenshots/roma-i-preview-1.png)
+[`data/maps.json`](data/maps.json) lists every landmark map with its download link, size and SHA-256. [`data/server-cities.json`](data/server-cities.json) lists the server cities with coordinates. Run `python3 scripts/build.py` after changing them to rebuild these pages.
 
-![Paris 4e Arrondissement, Paris, France preview](worlds/paris-4e/screenshots/paris-4e-preview-1.png)
+## Good to know
 
-![l'Eixample, Barcelona, Espana preview](worlds/barcelona-eixample/screenshots/barcelona-eixample-preview-1.png)
+The maps are generated, not built by hand. Streets, buildings and terrain follow the map data, but details can be simplified or missing. They are a good starting point for your own builds.
 
-![Yau Tsim Mong District, Hong Kong, China preview](worlds/yau-tsim-mong-hong-kong/screenshots/yau-tsim-mong-hong-kong-preview-1.png)
+## Map data and credits
 
-## Disclosure
+- Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
+- The worlds also contain data and assets from other sources, each under its own licence. See the [full list of sources and licences](https://mapmc.app/open-source-licenses).
 
-These worlds are generated with MapMC from real-world map data. MapMC is not official Minecraft and is not affiliated with Mojang or Microsoft.
+MapMC is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
